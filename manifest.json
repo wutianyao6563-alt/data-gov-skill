@@ -1,0 +1,91 @@
+{
+  "name": "data-gov",
+  "version": "2.0.0",
+  "description": "企业级数据治理专家技能包 - 基于 DAMA-DMBOK 2.0 体系",
+  "author": "OPC - 吴风鹏",
+  "license": "Commercial",
+  "homepage": "https://clawhub.com/skills/data-gov",
+  "repository": "https://github.com/opc-ai/skills/tree/main/data-gov",
+  "keywords": [
+    "数据治理",
+    "数据质量",
+    "数据安全",
+    "元数据管理",
+    "数据标准",
+    "DAMA",
+    "合规"
+  ],
+  "category": "data-governance",
+  "minOpenClawVersion": "1.0.0",
+  "main": "SKILL.md",
+  "files": {
+    "skill": "SKILL.md",
+    "frameworks": "frameworks/",
+    "references": "references/",
+    "scripts": "scripts/",
+    "templates": "templates/",
+    "examples": "examples/"
+  },
+  "capabilities": [
+    "数据标准管理",
+    "数据质量管理",
+    "数据安全治理",
+    "元数据管理",
+    "治理框架设计",
+    "合规咨询"
+  ],
+  "scripts": {
+    "quality_assessment": "scripts/quality_assessment.py",
+    "classification_scanner": "scripts/classification_scanner.py",
+    "lineage_analyzer": "scripts/lineage_analyzer.py"
+  },
+  "dependencies": {
+    "python": ">=3.8",
+    "packages": [
+      "pandas",
+      "sqlite3"
+    ]
+  },
+  "pricing": {
+    "consulting": "¥10,000 起",
+    "quality_assessment": "¥8,000 起",
+    "security_compliance": "¥15,000 起",
+    "metadata_management": "¥12,000 起"
+  },
+  "deliverables": {
+    "consulting": ["现状调研报告", "差距分析报告", "治理框架设计方案", "实施路线图"],
+    "quality": ["质量评估报告", "问题清单", "整改建议方案", "质量监控看板设计"],
+    "security": ["数据分级分类报告", "安全风险评估矩阵", "合规差距分析", "整改路线图"],
+    "metadata": ["元数据模型设计", "数据血缘图谱", "影响分析报告", "资产目录"]
+  },
+  "industryCases": [
+    "金融（城商行）- ¥120 万",
+    "医疗（三甲医院）- ¥98 万",
+    "零售（连锁）- ¥85 万"
+  ],
+  "releaseNotes": {
+    "2.0.0": {
+      "date": "2026-03-27",
+      "changes": [
+        "基于 DAMA-DMBOK 2.0 完整重构",
+        "新增 200+ 数据质量规则库",
+        "新增 3 个自动化 Python 脚本",
+        "新增 3 个行业案例（金融/医疗/零售）",
+        "新增 3 个实用模板（字典/报告/制度）",
+        "完善合规检查清单（数据安全法/个保法）"
+      ]
+    },
+    "1.0.0": {
+      "date": "2026-03-05",
+      "changes": [
+        "初始版本发布",
+        "基础数据治理能力"
+      ]
+    }
+  },
+  "contact": {
+    "name": "OPC 数据治理团队",
+    "email": "data-gov@opc.ai",
+    "wechat": "opc-data-gov"
+  }
+}
